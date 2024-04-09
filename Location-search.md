@@ -87,6 +87,35 @@ photon.komoot.io/api/?q=monoprix grenoble&lang=fr
 
 #### Data
 
+```
+{
+    "geometry": {
+        "coordinates": [
+            5.7153387,
+            45.1805534
+        ],
+        "type": "Point"
+    },
+    "type": "Feature",
+    "properties": {
+        "osm_id": 652825274,
+        "country": "France",
+        "city": "Grenoble",
+        "countrycode": "FR",
+        "postcode": "38000",
+        "county": "Isère",
+        "type": "house",
+        "osm_type": "N",
+        "osm_key": "shop",
+        "street": "Boulevard Joseph Vallier",
+        "district": "Eaux-Claires",
+        "osm_value": "supermarket",
+        "name": "Monoprix",
+        "state": "Auvergne-Rhône-Alpes"
+    }
+}
+```
+
 ### Feedback
 
 Good
