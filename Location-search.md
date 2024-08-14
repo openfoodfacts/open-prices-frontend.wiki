@@ -121,3 +121,34 @@ photon.komoot.io/api/?q=monoprix grenoble&lang=fr
 Good
 - fast
 - always up to date with OSM data
+
+## Open Prices API
+
+### Queries
+
+#### Examples
+
+https://prices.openfoodfacts.org/api/v1/locations?app_name=Open+Prices+Web+App
+
+#### Data
+
+```
+{
+    "id": 1,
+    "osm_id": 652825274,
+    "osm_type": "NODE",
+    "osm_name": "Monoprix",
+    "osm_display_name": "Monoprix, Boulevard Joseph Vallier, Secteur 1, Grenoble, Isère, Auvergne-Rhône-Alpes, France métropolitaine, 38000, France",
+    "osm_tag_key": "shop",
+    "osm_tag_value": "supermarket",
+    "osm_address_postcode": "38000",
+    "osm_address_city": "Grenoble",
+    "osm_address_country": "France",
+    "osm_address_country_code": "FR",
+    "osm_lat": 45.1805534,
+    "osm_lon": 5.7153387,
+    "price_count": 0,
+    "created": "2024-08-09T12:14:12.818262Z",
+    "updated": "2024-08-09T12:14:12.839531Z"
+}
+```
