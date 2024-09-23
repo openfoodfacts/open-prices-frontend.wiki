@@ -1,1 +1,1 @@
-Welcome to the open-prices-frontend wiki!
+see https://github.com/openfoodfacts/open-prices/wiki
